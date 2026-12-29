@@ -200,19 +200,47 @@ padding:25px;
     border-radius: 14px;
     text-decoration: none;
     color: #0f172a;
-    border: 1px solid #e0f2fe;
+    border: 1px solid #0e67dc;
     margin-bottom: 35px;
     transition: all 0.2s ease;
 }
 
+
+.option-card-miel {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background-color: #f0f9ff;
+    padding: 16px 20px;
+    border-radius: 14px;
+    text-decoration: none;
+    color: #0f172a;
+    border: 1px solid #0e67dc;
+    margin-bottom: 35px;
+    transition: all 0.2s ease;
+}
+
+
 .card-option-link:hover,
 .option-card-single:hover {
-    background-color: #e0f2fe;
+    background-color: #e0ecfe;
     transform: translateY(-1px);
 }
 
+.card-option-miel:hover,
+.option-card-miel:hover {
+    background-color: #e0ecfe;
+    transform: translateY(-1px);
+}
+
+
 .arrow-symbol,
 .arrow-icon {
+    font-size: 1.2rem;
+    color: #64748b;
+}
+
+.pancake-icon {
     font-size: 1.2rem;
     color: #64748b;
 }
@@ -225,12 +253,27 @@ padding:25px;
     color: #0f172a;
 }
 
+
+.option-card-miel h6 {
+    margin: 0;
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: #0f172a;
+}
+
 .card-info p,
 .option-card-single p {
     margin: 2px 0 0 0;
     font-size: 0.8rem;
     color: #64748b;
 }
+
+.option-card-miel p {
+    margin: 2px 0 0 0;
+    font-size: 0.8rem;
+    color: #64748b;
+}
+
 
 /* Botón Azul de Salir */
 .btn-salir,

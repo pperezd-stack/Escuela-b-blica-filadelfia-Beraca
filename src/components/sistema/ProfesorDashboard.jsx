@@ -59,6 +59,18 @@ const ProfesorDashboard = ({ nombre: nombreProp }) => {
                     </div>
                 </Link>
             </section>
+                      
+             <section className="boton-asistencia">
+                       <Link to="https://blog.elamasadero.com/la-receta-mas-facil-del-mundo-pancakes/" className="option-card-miel">
+                    <span className="pancake-icon">→</span>
+                    <div>
+                        <h6>Asistencia</h6>
+                        <p>Registra asistencia de alumnos a clases</p>
+                    </div>
+                </Link>
+            </section>
+
+
 
             {/* Botón Salir */}
             <div className="logout-container">
